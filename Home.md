@@ -1,3 +1,4 @@
+## Having multiple lists in a single RecyclerView (Android)
 #### Introduction
 I've been in trouble sometimes with `RecyclerView` when multiple lists are needed to be shown in a single page of the application. Its not a very good idea actually to have multiple lists in a single layout but however, the idea of having a `ScrollView` and the lists inside that `ScrollView` is even worse. 
 
